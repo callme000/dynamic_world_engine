@@ -18,7 +18,7 @@ Established the persistent multi-LLM "company" structure, DWE Project Growth Tre
 | Added | `docs/COMPANY_CHARTER.md` | Roles 0–5, cross-LLM workflow, and veto/drift triggers |
 | Added | `docs/reports/README.md` | Reporting rules & filename conventions |
 | Added | `docs/reports/TEMPLATE.md` | Mandatory report template with 6-point Deviation Check |
-| Added | `tools/overlord_check.py` | Read-only Overlord script checking git diff, reports, God Objects, and `Function.Call` spread |
+| Added/Updated | `tools/overlord_check.py` | Read-only Overlord radar: per-file report matching (stale/unreported), layer-dependency graph checks (`12` inversions), God Objects (`9` RED), `Function.Call` spread, `EngramResolver`/static-list checks, and `DWE-GTA-Research` mtimes |
 | Added | `AGENTS.md` | Cross-LLM root pointer for GPT/Codex/Claude tools |
 | Added/Updated | `GEMINI.md` | Non-negotiable guardrails + reporting requirement |
 | Added/Updated | `c:\Users\melod\Documents\DWE-GTA-Research\GEMINI.md` & `AGENTS.md` | Companion research-repo guardrails & reporting pointer |
